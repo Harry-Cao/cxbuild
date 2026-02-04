@@ -4,8 +4,9 @@ class Command(enum.Enum):
   LIST = "list"
   DELETE_CACHE = "dc"
   OPEN_CACHE = "oc"
-  AUTO = "auto"
+  AUTO = "udb"
   UPDATE = "u"
+  UPDATE_AND_BUILD = "ub"
   ROME_DOWNLOAD = "rd"
   BUILD = "b"
   
@@ -20,6 +21,8 @@ class Command(enum.Enum):
       return "Auto build"
     elif self == Command.UPDATE:
       return "Carthage update"
+    elif self == Command.UPDATE_AND_BUILD:
+      return "Carthage update and build"
     elif self == Command.ROME_DOWNLOAD:
       return "Rome download"
     elif self == Command.BUILD:

@@ -42,6 +42,10 @@ if __name__ == "__main__":
   elif command == Command.UPDATE.value:
     select_project(args.select)
     builder.carthage_update()
+  elif command == Command.UPDATE_AND_BUILD.value:
+    select_project(args.select)
+    builder.carthage_update()
+    builder.carthage_build()
   elif command == Command.ROME_DOWNLOAD.value:
     select_project(args.select)
     builder.rome_download()

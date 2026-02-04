@@ -24,6 +24,9 @@ def setupParser():
   # update
   update_parser = subparsers.add_parser(Command.UPDATE.value, help=Command.UPDATE.help())
   update_parser.add_argument(Options.SELECT.value, "--select", help=Options.SELECT.help(), default=None)
+  # update and build
+  update_build_parser = subparsers.add_parser(Command.UPDATE_AND_BUILD.value, help=Command.UPDATE_AND_BUILD.help())
+  update_build_parser.add_argument(Options.SELECT.value, "--select", help=Options.SELECT.help(), default=None)
   # rome_download
   rd_parser = subparsers.add_parser(Command.ROME_DOWNLOAD.value, help=Command.ROME_DOWNLOAD.help())
   rd_parser.add_argument(Options.SELECT.value, "--select", help=Options.SELECT.help(), default=None)
