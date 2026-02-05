@@ -44,22 +44,28 @@ cxbuild list
 - with project index
 
 ```bash
-cxbuild auto -s 0
+cxbuild udb -s 0
 ```
 
 - or with project name
 
 ```bash
-cxbuild auto -s project_name
+cxbuild udb -s project_name
 ```
 
 ### 3. Update and build
 
 ```bash
-cxbuild u -s 0 && cxbuild b -s 0
+cxbuild ub -s 0
 ```
 
-### 4. More
+### 4. Build only
+
+```bash
+cxbuild b -s 0
+```
+
+### 5. More
 
 ```bash
 cxbuild --help
